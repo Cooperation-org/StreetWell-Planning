@@ -1,0 +1,17 @@
+this sheet is used to collect the data from the CSVs,
+and put them there for further analysis and filtering. 
+Check "actual Planning\image.png" for filtering by property,
+and having the ability to see each account income and expenses.
+
+table coulmn 
+Expense Type,
+Amount Paid,
+Date Paid,
+Payee,
+Cost Center,
+Property,
+Description,
+Notes,
+Upload Receipt,
+Account Credited,
+Account Debited

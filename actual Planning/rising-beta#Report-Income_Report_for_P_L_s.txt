@@ -1,0 +1,62 @@
+the table has
+[
+Statement/Transaction Date
+Property
+Tenant (Or Other Payor)
+Income Type
+Description
+Amount Due
+Date Paid
+Amount Paid
+Account Credited
+Account Debited
+]
+
+whats in the form 
+Property: dropdown
+Unit/Suite/Apt #: radio buttons 
+
+A
+
+B
+
+C
+
+Common Area
+
+Other
+Tenant (Or Other Payor)*: dropdown
+Statement/Transaction Date: calendar 
+Billing Period Start Date: calendar 
+Billing Period End Date: calendar 
+Income Type: dropdown
+Notes: text 
+Description: text
+Amount Due: number
+Due Date: calendar 
+Amount Paid: number
+Date Paid: calendar 
+Balance Due: auto calculated 
+Rising Account Credited: dropdown
+Upload Receipt/Statement Here
+Select File: DND or file input
+Part of Bundled Invoice/Payment? : checkbox
+Check this box if tenant or customer paid this payment along with other invoices - for example, if the tenant paid the rent and the water bill together, or the rent and a late charge together.
+Date Payment Posted: calendar 
+Double Entry Books
+Account Credited: dropdown
+Account Debited: dropdown
+Transaction Amount: numbers
+Retired Fields
+Account Debited (Or Loan Number): dropdown
+
+
+Notes 
+Property: dropdown has all the properties 
+Tenant (Or Other Payor)*: dropdown has all the tenants
+Income Type: dropdown has some options 
+Rising Account Credited: dropdown with the accounts 
+Account Credited: dropdown with the accounts
+Account Debited: dropdown with the accounts
+Account Debited (Or Loan Number): dropdown with the accounts
+

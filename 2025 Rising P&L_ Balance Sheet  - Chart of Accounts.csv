@@ -1,0 +1,72 @@
+Account Category,Account Number,Account Description
+Assets (1000–1999),1010,Cash/Bank (NCB) 9985
+Assets (1000–1999),1020,Accounts Receivable – Security Deposits
+Assets (1000–1999),1021,Cash/Bank (NCB – Security Deposits) 6128
+Assets (1000–1999),1260,Property Assets - Acquisition Costs
+Assets (1000–1999),1261,Property Assets - Architect & Engineering Costs(Capitalized)
+Assets (1000–1999),1262,Property Assets - Contractor Costs (Capitalized)
+Assets (1000–1999),1263,Carrying Costs - Utilities (During Renovation)
+Assets (1000–1999),1264,Carrying Costs - Builders Risk Insurance (During Renovation)
+Assets (1000–1999),1265,Carrying Costs - Interest (During Renovation)
+Assets (1000–1999),1266,Carrying Costs - Taxes (During Renovation)
+Assets (1000–1999),1267,Carrying Costs - Fines & Citations (During Renovation)
+Assets (1000–1999),1268,Carrying Costs - Miscellaneous (During Renovation)
+Liabilities (2000–2999),2010,Account Payables - Vendors - General
+Liabilities (2000–2999),2011,Account Payables - Vendors - Architect
+Liabilities (2000–2999),2012,Account Payables - Property Management and Maintenance
+Liabilities (2000–2999),2013,Account Payables - Insurance
+Liabilities (2000–2999),2014,Account Payables - Interest
+Liabilities (2000–2999),2015,Account Payables - Utilities
+Liabilities (2000–2999),2016,Account Payables - Contractor Costs
+Liabilities (2000–2999),2017,Account Payables – Employee Reimbursements
+Liabilities (2000–2999),2018,Account Payables – Education and Training
+Liabilities (2000–2999),2019,Account Payables - Crew Meals
+Liabilities (2000–2999),2020,Account Payables - Property Taxes
+Liabilities (2000–2999),2021,Account Payables - Bank Charges
+Liabilities (2000–2999),2022,Account Payables – Parent Subsidy
+Liabilities (2000–2999),2023,Account Payables - Property Assets  Acquisition Costs
+Liabilities (2000–2999),2024,Account Payables – Tenant Refunds
+Liabilities (2000–2999),2100,Security Deposits Held
+Liabilities (2000–2999),2311,Loan Payables – Butler Loan
+Liabilities (2000–2999),2312,Loan Payables – Kardia Loan
+Liabilities (2000–2999),2401,Loan Payables – SEED/BRED Loan #11635
+Liabilities (2000–2999),2402,Loan Payables – SEED/BRED Loan #11037
+Liabilities (2000–2999),2403,Loan Payables – SEED/BRED Loan #11645
+Liabilities (2000–2999),2404,Loan Payables – SEED/BRED Loan #11646
+Operating Expenses (6000–6999),6011,Property Management and Maintenance - IT Subscriptions and Services
+Operating Expenses (6000–6999),6020,Property Management and Maintenance - General
+Operating Expenses (6000–6999),6021,Property Management and Maintenance - Pest Control
+Operating Expenses (6000–6999),6022,Property Management and Maintenance - Landlord’s Insurance
+Operating Expenses (6000–6999),6023,Property Management and Maintenance - PM's Wages and Benefits
+Operating Expenses (6000–6999),6024,Property Management and Maintenance  - Permits / Inspection
+Operating Expenses (6000–6999),6025,Property Management and Maintenance - Property Taxes
+Operating Expenses (6000–6999),6026,Property Management and Maintenance - Utilities
+Operating Expenses (6000–6999),6027,Property Management and Maintenance - Registration and Licensing
+Operating Expenses (6000–6999),6028,"Property Management and Maintenance - PM's Mileage, Travel & Parking"
+Operating Expenses (6000–6999),6029,Property Management and Maintenance - Bank Charges Related to Tenant Transactions
+Operating Expenses (6000–6999),6030,Property Management and Maintenance - Rent Court Expenses
+Operating Expenses (6000–6999),6031,Property Management and Maintenance - PM's Travel and entertainment
+Operating Expenses (6000–6999),6032,Property Management and Maintenance – Tenant Refunds
+Other Expenses (7000–7999),7002,Administrative Expense - business taxes
+Other Expenses (7000–7999),7003,Administrative Expense - Office Supplies
+Other Expenses (7000–7999),7004,Administrative Expense - Bank Fees - NSF charge
+Other Expenses (7000–7999),7102,Loan Interest Expense – Butler Loan
+Other Expenses (7000–7999),7103,Loan Interest Expense – Kardia Loan
+Other Expenses (7000–7999),7201,Loan Interest Expense – SEED/BRED Loan #11635
+Other Expenses (7000–7999),7202,Loan Interest Expense – SEED/BRED Loan #11037
+Other Expenses (7000–7999),7203,Loan Interest Expense – SEED/BRED Loan #11645
+Other Expenses (7000–7999),7204,Loan Interest Expense – SEED/BRED Loan #11646
+Revenue (4000–4999),4000,Rental Income
+Revenue (4000–4999),4010,Late Fee Income
+Revenue (4000–4999),4020,Pet Fee Income
+Revenue (4000–4999),4030,Pass Through Utility Income
+Revenue (4000–4999),4031,Security Deposits
+Revenue (4000–4999),4040,Pass Through Maintenance Income
+Revenue (4000–4999),4050,Pass Through Court Fee Income
+Revenue (4000–4999),4060,Pass Through NSF Fee Income
+Revenue (4000–4999),4070,Tenant Refund Reimbursements (Refunds Received)
+Revenue (4000–4999),4080,Accounts Receivable - General
+Revenue (4000–4999),4090,Grant Income – DHCD
+Revenue (4000–4999),4091,Grant Income – WNADA
+Revenue (4000–4999),4092,Grant Income – MAHT
+Revenue (4000–4999),4099,Other Tenant Charges Income

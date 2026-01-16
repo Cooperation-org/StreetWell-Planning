@@ -1,0 +1,1 @@
+{"code":3000,"data":[{"Status":"Draft","Updated_At":"01-Jan-2024 11:38:42","Description":"Test Invoice","Period_Starting":"01-Jan-2023 00:00:00","Due_Date":"31-Jan-2024","Amount":"438.55","Period_Ending":"31-Dec-2023 00:00:00","Invoice_ID":"INV-001","Relationship":"TestRelationship","ID":"11111","Created_At":"01-Jan-2024 11:38:25"}]}

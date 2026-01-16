@@ -1,0 +1,22 @@
+{
+  "name": "zoho-creator-csv-export",
+  "version": "1.0.0",
+  "description": "Download all Zoho Creator reports as CSV files using OAuth",
+  "main": "download_all_creator_csvs.js",
+  "scripts": {
+    "start": "node download_all_creator_csvs.js"
+  },
+  "keywords": [
+    "zoho",
+    "creator",
+    "csv",
+    "export",
+    "oauth"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.1"
+  }
+}

@@ -1,0 +1,84 @@
+the table has
+[
+Added Time
+Property
+Payee
+Date Paid
+Amount Paid
+Amount Due
+Balance Due
+Transaction Date
+Transaction Amount
+Account Credited
+Account Debited
+Date Seed Draw Issued to Cover This Expense
+Notes
+Description
+Check #
+AFS Invoice #
+Upload Receipt
+Expense Type
+Bundled Payment Amount
+Cost Center
+Due Date
+Date Payment Cleared
+Payee Account (TEST MULTI FIELD)
+(Retiring) Rising Account Debited
+Employee Owed Reimbursement
+Date Rising Reimbursed Employee
+Turnover?
+
+]
+
+whats in the form 
+Cost Center
+
+Administration, Overhead & Debt Service
+
+Property Management & Maintenance
+
+Capital Investment: Property Acquisition & Renovation
+Turnover?
+
+Yes
+Property
+Unit/Suite/Apt#
+Billing Period Start Datedd-MMM-yyyy
+Billing Period End Datedd-MMM-yyyy
+Payee
+Payee Account (Account Credited)
+Payee Account (TEST MULTI FIELD)
+Expense Type*
+Notes
+Description
+Amount Due
+#,###,###.##
+$
+Due Datedd-MMM-yyyy
+Date Paiddd-MMM-yyyy
+Amount Paid
+#,###,###.##
+$
+Balance Due
+Part of Bundled Payment?
+(Retiring) Rising Account Debited
+Check #
+Upload Receipt
+Select FileNo file chosen
+Date Payment Cleareddd-MMM-yyyy
+Renovation Project SubTask #
+#######
+AFS Invoice #
+Date Seed Draw Issued to Cover This Expensedd-MMM-yyyy
+Double Entry Bookkeeping
+Transaction Datedd-MMM-yyyy
+Account Credited
+Account Debited
+Transaction Amount
+#,###,###.##
+$
+execute bulk edit
+currently this in combination with "trigger bulk edit" is scripted only to populate the "transaction amount" field with the value entered in the "amount paid" field
+trigger bulk edit
+currently this in combination with "execute bulk edit" is scripted only to populate the "transaction amount" field with the value entered in the "amount paid" field
+
